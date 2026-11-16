@@ -1,0 +1,2 @@
+module(name = "fingerprint-focus-mcp", version = "0.0.0")
+# # TODO: add language bazel_dep + BUILD targets
