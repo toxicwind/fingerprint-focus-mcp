@@ -75,4 +75,4 @@ comment — surviving version shifts per the Morphe doctrine.
 - [ ] installed in omp mcp.json (direct, not thresher)
 - [ ] prove end-to-end: resolve a site in live Objekt64.dll idb (e.g. the
       load-append byte sig), focus the host window
-- [ ] document in the estate product and commit
+- [ ] document in the pens product and commit
